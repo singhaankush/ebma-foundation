@@ -1,7 +1,7 @@
 import React from 'react';
 
 // Update this link anytime with your EBMA Foundation WhatsApp or redirect link
-const WHATSAPP_LINK = 'https://wa.me/919620002481';
+const WHATSAPP_LINK = 'https://wa.me/917002369465';
 
 export default function WhatsAppFloat() {
   return (
