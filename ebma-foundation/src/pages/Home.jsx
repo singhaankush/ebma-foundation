@@ -34,8 +34,7 @@ const HERO_SLIDES = [
     subtitle:
       "Safe surgical care and post-op follow-up for children across underserved regions.",
     badge: "Slide 01 • Surgical Care",
-    image:
-      "/public/image.png",
+    image: "/image.png",
   },
   {
     id: "slide-2",
@@ -43,8 +42,7 @@ const HERO_SLIDES = [
     subtitle:
       "Working with local schools to provide speech learning support for children with clefts.",
     badge: "Slide 02 • Cleft Education",
-    image:
-      "/public/2-2-1024x576.png",
+    image: "/2-2-1024x576.png",
   }
 ];
 
